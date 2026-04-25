@@ -1,0 +1,13 @@
+{
+    "events": [
+        {
+            "logStreamName": "2026/04/25/[$LATEST]ca3cecf1da6543ffbeff8b6770146579",
+            "timestamp": 1777121903989,
+            "message": "INIT_START Runtime Version: nodejs:18.v106\tRuntime Version ARN: arn:aws:lambda:us-east-1::runtime:6142085c48f8ddf451e505bf20bb9ebc02a540b974a9898df948c22764025aaf\n",
+            "ingestionTime": 1777121908808,
+            "eventId": "39631142767586290804556988846300593728016531908178804736"
+        },
+        {
+            "logStreamName": "2026/04/25/[$LATEST]ca3cecf1da6543ffbeff8b6770146579",
+            "timestamp": 1777121904187,
+            "message": 
